@@ -1,0 +1,10 @@
+node_modules
+dist
+logs.log
+.nyc_output
+.vscode
+local-storage
+server.exe
+www-linux
+www-macos
+www-win.exe
